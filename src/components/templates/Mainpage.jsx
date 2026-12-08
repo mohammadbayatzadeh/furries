@@ -1,5 +1,3 @@
-import React from "react";
-
 //elements
 import Modal from "../modules/Modal";
 import SocialMedia from "../elements/SocialMedia";

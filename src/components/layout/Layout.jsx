@@ -1,5 +1,3 @@
-import React from "react";
-
 //modules
 import Header from "./Header";
 
